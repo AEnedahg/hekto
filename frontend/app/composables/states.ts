@@ -1,0 +1,1 @@
+export const useActive = () => useState<boolean>("active", () => false);
